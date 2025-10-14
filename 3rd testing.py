@@ -1,0 +1,1 @@
+number = int(input("How many numbers do you have?"))
